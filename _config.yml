@@ -1,0 +1,18 @@
+# Fill these in before publishing. Pages read them as {{ site.app_name }} etc.
+app_name: "fit-journey"
+support_email: "sharmaakshay177@gmail.com"
+developer_name: "Akshay Sharma"
+policy_effective_date: "10-12-2026"
+
+# Shown in the browser tab and the site header. Use the app name.
+title: "fit-journey"
+description: "Help, FAQ and privacy policy for the fit journey workout tracker."
+
+theme: minima
+header_pages:
+  - support.md
+  - faq.md
+  - privacy.md
+
+exclude:
+  - README.md
