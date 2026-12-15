@@ -50,11 +50,11 @@ Backup files contain your app data (not your settings) and are compressed but no
 - **In Google Drive:** delete the backup folder the app created, then empty the trash.
 - **Google access:** sign out in Settings › Google Account, and remove the app at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
-Since we hold none of your data, there's nothing for us to delete on our side.
+Everything is deleted when you take these steps. We keep nothing, so there is no retention period.
 
 ## Children
 
-The app isn't directed at children under 13 and we don't knowingly collect information from them. It collects no personal information from anyone.
+The app isn't directed at children under 13, and we don't knowingly collect information from them. It collects no personal information from anyone.
 
 ## Changes to this policy
 
